@@ -2,10 +2,20 @@
  "wallpaper": "",
  "sites": [
   {
-   "key": "asmrgay_novel",
-   "name": "ASMRGay 有声小说",
+   "key": "asmrgay_baiJie",
+   "name": "少妇白洁（叶倩彤演播）",
    "type": 1,
-   "api": "https://wxjy1125-star.github.io/tvbox/asmrgay.json",
+   "api": "https://wxjy1125-star.github.io/tvbox/asmrgay_1.json",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": ""
+  },
+  {
+   "key": "asmrgay_jinLin",
+   "name": "金鳞岂是池中物（叶倩彤演播）",
+   "type": 1,
+   "api": "https://wxjy1125-star.github.io/tvbox/asmrgay_2.json",
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 0,

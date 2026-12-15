@@ -49,12 +49,21 @@ def build():
             'vod_play_url': play, 'type_id': 1, 'type_name': '有声小说',
             'vod_time': time.strftime('%Y-%m-%d %H:%M:%S'),
         })
+    here = os.path.dirname(os.path.abspath(__file__))
+    class_row = [{'type_id': 1, 'type_name': '有声小说'}]
+    # 每本书一个独立的 CMS 文档：TVBox 详情请求带上 ids 时，静态文件无法按参数返回，
+    # 一份文件里放两本会导致详情总是取到第一条（两本书内容重复），所以拆开。
+    for row in rows:
+        one = {'code': 1, 'msg': '数据列表', 'page': 1, 'pagecount': 1, 'limit': '20',
+               'total': 1, 'list': [row], 'class': class_row}
+        out = os.path.join(here, 'asmrgay_%s.json' % row['vod_id'])
+        with open(out, 'w', encoding='utf-8') as f:
+            json.dump(one, f, ensure_ascii=False, indent=1)
+        print('wrote', out, row['vod_name'], row['vod_total'])
     doc = {'code': 1, 'msg': '数据列表', 'page': 1, 'pagecount': 1, 'limit': '20',
-           'total': len(rows), 'list': rows, 'class': [{'type_id': 1, 'type_name': '有声小说'}]}
-    out = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'asmrgay.json')
-    with open(out, 'w', encoding='utf-8') as f:
+           'total': len(rows), 'list': rows, 'class': class_row}
+    with open(os.path.join(here, 'asmrgay.json'), 'w', encoding='utf-8') as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
-    print('wrote', out, [(r['vod_name'], r['vod_total']) for r in rows])
 
 if __name__ == '__main__':
     build()
