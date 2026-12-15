@@ -1,10 +1,11 @@
-# TVBox · ASMRGay 有声小说接口
+# TVBox · ASMRGay 音频接口
 
-- TVBox 配置地址：`https://<owner>.github.io/<repo>/tvbox.json`
-- 每本书是一个独立站点，各用一个静态 CMS JSON：
-  - `asmrgay_1.json`：少妇白洁（55 集）
-  - `asmrgay_2.json`：金鳞岂是池中物（225 集）
-- 之所以拆开：GitHub Pages 会忽略 `?ac=...&ids=...` 查询串，一份 JSON 里放两本时，TVBox 的详情请求总会取第一条，导致两本书显示成同一本。每本一份独立文件后就不会混淆。
-- `asmrgay.json` 是两本合并的备份，仅供查看，配置不再引用。
-- 刷新：`python3 build_static.py`（或 GitHub Actions 每天自动跑一次）
-- 生成配置：`python3 make_config.py <owner> <repo>`
+- TVBox 配置地址：`https://wxjy1125-star.github.io/tvbox/tvbox.json`
+- 内容：2 个小说站点 + 60 个音频分块站点（合计 25,783 个音频文件）
+  - 少妇白洁（叶倩彤演播）：`asmrgay_1.json`，55 集
+  - 金麟岂是池中物（叶倩彤演播）：`asmrgay_2.json`，225 集
+  - 其余 25,503 个音频来自已抓取的 asmrgay 目录，分布在 `asmrgay_all_001.json` ~ `asmrgay_all_060.json`，每块 500 集，分块清单见 `chunks.json`
+- 说明：asmrgay 全站未抓完（已抓 3,086 个目录，约 7,612 个目录未抓取），其余目录后续补齐后可重新生成分块
+- 每个站点都只有一个作品，避免静态 JSON 被 TVBox 详情请求取到错误条目
+- 自动刷新：`.github/workflows/refresh.yml` 每天刷新两个小说文件（`build_static.py`）
+- 全站分块生成：`python3 build_tvbox_all.py <owner>/<repo>`（读取 `/root/workspace/asmrgay_tree.json` 抓取缓存）

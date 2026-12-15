@@ -60,10 +60,7 @@ def build():
         with open(out, 'w', encoding='utf-8') as f:
             json.dump(one, f, ensure_ascii=False, indent=1)
         print('wrote', out, row['vod_name'], row['vod_total'])
-    doc = {'code': 1, 'msg': '数据列表', 'page': 1, 'pagecount': 1, 'limit': '20',
-           'total': len(rows), 'list': rows, 'class': class_row}
-    with open(os.path.join(here, 'asmrgay.json'), 'w', encoding='utf-8') as f:
-        json.dump(doc, f, ensure_ascii=False, indent=1)
+
 
 if __name__ == '__main__':
     build()
