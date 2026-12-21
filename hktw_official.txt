@@ -1,0 +1,17 @@
+香港官方,#genre#
+港台电视31,https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+港台电视32,https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
+港台电视33,https://rthktv33-vos-live.akamaized.net/Content/HLS/Live/channel(rthk_ch33)/index.m3u8
+港台电视34,https://rthktv34-vos-live.akamaized.net/Content/HLS/Live/channel(rthk_ch34)/index.m3u8
+港台电视35,https://rthktv35-vos-live.akamaized.net/Content/HLS/Live/channel(rthk_ch35)/index.m3u8
+台湾官方(YouTube),#genre#
+中视,https://www.youtube.com/c/twctvnews/live
+中视新闻台,https://www.youtube.com/watch?v=TCnaIE_SAtM
+公视主频,https://www.youtube.com/channel/UCXgIO9jJVsX5_2ideiSkfvA/live
+公视台语台,https://www.youtube.com/watch?v=6KlRR_DGhmI
+TaiwanPlus,https://www.youtube.com/watch?v=dZp87qnWelE
+民视新闻台,https://www.youtube.com/watch?v=ylYJSBUgaMA
+台视,https://www.youtube.com/watch?v=uDqQo8a7Xmk
+台视新闻台,https://www.youtube.com/@TTV_NEWS/live
+国会频道1,https://www.youtube.com/watch?v=x6XVbD7Ln78
+国会频道2,https://www.youtube.com/watch?v=Lj8OWF6nzcg
