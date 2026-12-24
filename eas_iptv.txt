@@ -56,7 +56,7 @@ DUST (1080p),https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
 EBC Foreign Movie,http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
 FILMBOX+ Festival,https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
 FILMBOX+ Festival HD (1080p),https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
-Harbin Movie Channel,https://stream.hrbtv.net/yspd/playlist.m3u8
+Harbin Movie Channel,http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 HBO Asia Taiwan (1080p),http://125.227.210.55:1003/VideoInput/play.ts
 HomePlus,https://homeplushls.wns.live/hls/stream.m3u8
 Jiangsu Movie Channel (576p),http://223.110.243.134/PLTV/4/224/3221225937/index.m3u8
@@ -113,7 +113,6 @@ RT India (1080p),https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
 RTHK TV 35 (1080p) [Geo-blocked],https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 SET News (1080p) [Geo-blocked],http://seb.sason.top/sc/sllive_fhd.m3u8
 Shuozhou News Comprehensive Channel,rtmp://124.167.237.85:9935/live/xwzh2_sb
-TDM Information (720p) [Not 24/7],https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 TOI Global (1080p),https://live.sli.ke/live/npnhm84gz9/master.m3u8
 Tonghua TV (1080p),http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
 TRT World (720p),https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
@@ -382,7 +381,6 @@ K Shopping (1080p),https://fhs8036.bd-61.ktcdn.co.kr/klive/smil:klive.smil/playl
 Lotte Home Shopping (720p),https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8
 Lotte OneTV (720p),https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8
 NS Home Shopping (720p),https://livestream.nsmall.com/IPHONE/nsmallMobile.m3u8
-NS Shop+ (720p),https://shoppstream.nsmall.com/IPHONE/mobile.m3u8
 QVC (Japan) (1080p),https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 Shinsegae TV Shopping (720p),https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8
 Shop Channel (1080p) [Not 24/7],https://stream3.shopch.jp/HLS/master.m3u8
