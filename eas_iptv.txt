@@ -12,6 +12,7 @@ DG:TV (1080p),https://mdn.dg.church/673ac57a073a4-1/index.m3u8
 EWTN (United States) Asia-Pacific (720p),https://cdn3.wowza.com/1/QmVNUVhTNTZSS3Uz/YWQ0aHpi/hls/live/playlist.m3u8
 FGTV (South Korea) (720p),https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8
 GCN (720p),http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8
+GOD TV Asia (576p),https://cdn.pishow.tv/ott/live/1391/master.m3u8
 Good 2 (720p),https://live.streamingfast.net/osmflivech2.m3u8
 Good TV (South Korea) (1080p),http://mobliestream.c3tv.com:1935/live/goodtv.sdp/playlist.m3u8
 Good TV (Taiwan) (720p) [Not 24/7],https://live.streamingfast.net/osmflivech1.m3u8
@@ -54,6 +55,7 @@ Cinemax Asia Taiwan (1080p),http://125.227.210.55:1001/VideoInput/play.ts
 CND Film Middle School Channel,http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
 DUST (1080p),https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
 EBC Foreign Movie,http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
+EBC Movie,http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
 FILMBOX+ Festival,https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
 FILMBOX+ Festival HD (1080p),https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
 Harbin Movie Channel,http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
@@ -65,7 +67,10 @@ Jilin Movie Channel,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c
 Mei Ah Movie Channel (1080p),http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
 MN+ (720p),https://cdn4.skygo.mn/live/disk1/MNplus91/HLSv3-FTA/MNplus91.m3u8
 MovieBox (1080p),https://cdn4.skygo.mn/live/disk1/Moviebox/DASH-FTA/Moviebox.mpd
+now Baogu Movies,http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+now Baogu Superstars,http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y
 QTV-3,http://119.166.53.110:85/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
+Videoland Movie,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
 News,#genre#
 ABC News Live (720p),https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8
 Al Jazeera English (1080p),https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
@@ -97,6 +102,7 @@ France 24 English (1080p),https://freem3u.xyz/api/live/play.m3u8?vid=96
 Gugbang TV (1080p) [Not 24/7],http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
 Harbin Comprehensive News Channel,https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 Hebi News Channel (480p) [Not 24/7],http://pili-live-hls.hebitv.com/hebi/hebi.m3u8
+HOY 78,http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
 Hunan News Channel [Geo-blocked],http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8
 i24NEWS English World (1080p),https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8
 Jingmen Comprehensive News Channel,https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
@@ -126,6 +132,7 @@ AbejalesTV (720p),https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/pla
 Asian Drama (1080p),http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 AsianBox (1080p),https://cdn4.skygo.mn/live/disk1/AsianBOX/DASH-FTA/AsianBOX.mpd
 CCTV-3 (720p),http://74.91.26.218:82/live/cctv3hd.m3u8
+CTi Entertainment,http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
 Discovery Asia Taiwan (1080p),http://125.227.210.55:1004/VideoInput/play.ts
 DreamTV (1080p),https://cdn4.skygo.mn/live/disk1/Dreambox/DASH-FTA/Dreambox.mpd
 Hunan Entertainment Channel,http://192.151.150.154/live/hnyl.m3u8
@@ -137,6 +144,7 @@ MTV (Japan),http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&tok
 NHK World Premium (720p),https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 NHTV (720p),http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8
 Ningxia Satellite Channel (576p),http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8
+now Chinese Drama Channel,http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
 Pet Club TV (1080p),https://petclub-samsungaus.amagi.tv/playlist.m3u8
 TDM Entertainment (720p),https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
 TVBS-Asia (1080p),http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
@@ -193,6 +201,7 @@ HLDR-DTV (540p) [Not 24/7],http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 HLKJ-DTV,https://media.jibs.co.kr/stream/1/play.m3u8
 HLKU-DTV (360p) [Not 24/7],https://stream.bsmbc.com/livetv/BusanMBC_TV_onairstream/playlist.m3u8
 HLQS-DTV (540p) [Not 24/7],https://vod.obs.co.kr:444/live/obsstream1/tv.stream/playlist.m3u8
+HOY 77,http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77
 HOY TV (1080p) [Geo-blocked],https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
 Hunan Economy Channel,https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 Jiangsu City Channel (576p),http://183.207.248.71/gitv/live1/G_JSCS/G_JSCS
@@ -234,6 +243,7 @@ Taiwan Indigenous TV (720p),https://streamipcfapp.akamaized.net/live/_definst_/l
 TDM Ou Mun (720p),http://61.244.22.4/ch1/ch1.live/playlist.m3u8
 TDM-Macau Satellite (720p),https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
 TenGer TV (1080p),https://cdn4.skygo.mn/live/disk1/VTV/DASH-FTA/VTV.mpd
+The Filipino Channel (1080p),http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
 TM TV (Mongolia) (1080p),https://cdn4.skygo.mn/live/disk1/TM/DASH-FTA/TM.mpd
 TV5 (1080p),https://cdn4.skygo.mn/live/disk1/TV5HD/DASH-FTA/TV5HD.mpd
 TV5Monde France Belgium Switzerland Monaco (720p),https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8
@@ -264,6 +274,7 @@ CCTV-Culture of Quality SD (1080p),http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u
 CHC Home Theater (1080p),http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8
 Documentary Humanities Channel (1080p),http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8
 Dunhuang TV (1080p),http://117.156.28.119/270000001111/1110000028/index.m3u8
+EBC Variety,http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
 Fujian Straits TV,http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 Global TV (Mongolia) (1080p),https://cdn4.skygo.mn/live/disk1/GlobalTV/DASH-FTA/GlobalTV.mpd
 Golden Jade (1080p),http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
@@ -301,7 +312,9 @@ Tianjin TV (1080p),http://39.134.115.163:8080/PLTV/88888910/224/3221225698/index
 TTV (Taiwan) (720p),http://162.19.247.76:22222/live/taishi/index.m3u8
 TV5Monde Pacific,http://103.190.232.129/stream/tvb/pacifique/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg
 TV Chosun 2 (720p),http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
+Videoland Max TV,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
 ViuTV (1080i),http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+ViuTVsix,http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
 VoA TV China (1080p),https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 WBC TV (1080p),https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8
 Xi'an Silk Road Channel (404p) [Not 24/7],http://stream2.xiancity.cn/xatv5/playlist.m3u8
@@ -348,6 +361,10 @@ Shandong TV Children's Channel (406p) [Geo-blocked],http://livealone302.iqilu.co
 Upin & Ipin Channel (360p),https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8
 Zhejiang Children's Channel,rtmp://splay-qukan.cztv.com/live/1792055184232041?auth_key=1886663369-8067bfcb3c684fe98dc7e8ab4b018582-0-3adb461e15e39f56e7a75b9b7f80377d
 ZooMoo (1080p),https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+General;News,#genre#
+Arirang TV (1080p),http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+Arirang TV Korea (1080p),https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8
+Arirang TV UN (1080p),https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 Entertainment;Family;General,#genre#
 Asia TV (720p),https://stream.asiatvnet.com/1/live/master.m3u8
 Movies;Series,#genre#
@@ -361,6 +378,7 @@ CCTV-2 (720p),http://74.91.26.218:82/live/cctv2hd.m3u8
 CGTN Global Biz (1080p),https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
 CNBC Asia HD (1080p),https://freem3u.xyz/api/live/play.m3u8?vid=9855
 Hong Kong International Business Channel (1080p) [Geo-blocked],https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
+HOY 76,http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
 Jiangxi Economy & Life Channel,https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv3.m3u8
 Xi'an Business Information Channel (180p) [Not 24/7],http://stream2.xiancity.cn/xatv3/playlist.m3u8
 Xuzhou Economic Life Channel (1080p),http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221225947/index.m3u8
@@ -381,6 +399,7 @@ K Shopping (1080p),https://fhs8036.bd-61.ktcdn.co.kr/klive/smil:klive.smil/playl
 Lotte Home Shopping (720p),https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8
 Lotte OneTV (720p),https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8
 NS Home Shopping (720p),https://livestream.nsmall.com/IPHONE/nsmallMobile.m3u8
+NS Shop+ (720p) [Geo-blocked],https://shoppstream.nsmall.com/IPHONE/mobile.m3u8
 QVC (Japan) (1080p),https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 Shinsegae TV Shopping (720p),https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8
 Shop Channel (1080p) [Not 24/7],https://stream3.shopch.jp/HLS/master.m3u8
@@ -409,6 +428,7 @@ Racer Select (1080p),https://amg00378-amg00378c4-freelivesports-emea-5637.playou
 Shandong TV Sports Channel (1080p) [Geo-blocked],http://livealone302.iqilu.com/iqilu/typd.m3u8
 Sports Television (1080p) [Not 24/7],https://live.koryocdn.org/sports/index.m3u8
 TDM Sports (720p),https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
+Videoland Sports,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
 Education,#genre#
 CCTV-7 (720p),http://74.91.26.218:82/live/cctv7hd.m3u8
 CCTV-10 (720p),http://74.91.26.218:82/live/cctv10hd.m3u8
@@ -447,6 +467,7 @@ CCTV-15 (720p),http://74.91.26.218:82/live/cctv15hd.m3u8
 CCTV-Storm Music (1080p),http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
 Euro Indie Music Chart TV (360p),http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
 Gugak TV (1080p),https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
+Trace Christmas,https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8
 TV Bozsike Hamburg HD (1080p),https://rtmp.radiobozsike.com/hls/stream1.m3u8
 Vijay Takkar APAC (1080p),https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd
 Lifestyle,#genre#
@@ -517,8 +538,12 @@ Science,#genre#
 Shandong TV Agricultural Science Channel (406p) [Geo-blocked],http://livealone302.iqilu.com/iqilu/nkpd.m3u8
 Entertainment;General,#genre#
 Television Caribe (1080p),https://televisioncaribe.com/index.m3u8
+Animation;Music,#genre#
+The Indie Beat Television (720p),https://tv.theindiebeat.fm/hls/stream.m3u8
 Cooking;Lifestyle,#genre#
 TV5MONDE Chefs (1080p),https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
+Series,#genre#
+Videoland Drama,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
 Documentary;Education;Outdoor;Relax,#genre#
 WildEarth (1080p),https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
 Travel,#genre#
