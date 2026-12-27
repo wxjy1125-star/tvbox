@@ -123,7 +123,7 @@ TOI Global (1080p),https://live.sli.ke/live/npnhm84gz9/master.m3u8
 Tonghua TV (1080p),http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
 TRT World (720p),https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
 TRT World HD,https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
-TTV News,https://live.wcetv.com/hls/master-ttvnews.m3u8
+TTV News [Not 24/7],https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8
 TVBS News [Geo-blocked],http://seb.sason.top/sc/tvbsxw_fhd.m3u8
 UN Web TV (540p),https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
 WION (1080p),http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8
@@ -223,7 +223,6 @@ MNB World (1080p),https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.
 Nanchang News & Generalist Channel,https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8
 NBT World (1080p),https://cdn-edge.iiptvcdn.com/live_event/smil:d36f-93c1-9c58-fdcc-427f.smil/playlist.m3u8
 NHK General TV JOJG-DTV (1080i),https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
-Nippon TV,https://ntv5.mov3.co/hls/ntv.m3u8
 NTD TV Asia-Pacific,https://live.ntdtv.com/aplive200/playlist.m3u8
 NTD TV China,https://live.ntdtv.com/cnlive900/playlist.m3u8
 NTV (Mongolia) (1080p),https://cdn4.skygo.mn/live/disk1/NTVHD/DASH-FTA/NTVHD.mpd
@@ -279,7 +278,7 @@ Fujian Straits TV,http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 Global TV (Mongolia) (1080p),https://cdn4.skygo.mn/live/disk1/GlobalTV/DASH-FTA/GlobalTV.mpd
 Golden Jade (1080p),http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
 GTV (Mongolia) (1080p),https://cdn4.skygo.mn/live/disk1/GTV/DASH-FTA/GTV.mpd
-Guangdong Satellite TV,https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
+Guangdong Satellite TV [Not 24/7],https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
 High Channel TV (1080p),http://117.156.28.119/270000001111/1110000146/index.m3u8
 HOY Infotainment (1080p) [Geo-blocked],https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 Hunan TV (2160p),http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
@@ -446,7 +445,7 @@ Ryongnamsan Television (1080i) [Not 24/7],https://live.koryocdn.org/ryongnamsan/
 Zhejiang Education Technology Channel,rtmp://splay-qukan.cztv.com/live/1792059848292249?auth_key=1886667907-3d9b01248b784f0dad521e451a627376-0-810b24f67775043e86a4337d9660392c
 Culture,#genre#
 CCTV-8 (720p),http://74.91.26.218:82/live/cctv8hd.m3u8
-Hakka TV,https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
+Hakka TV [Not 24/7],https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 Indigenous TV (720p),http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
 Lanzhou Culture & Tourism Channel,https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 Malchin TV (1080p),https://cdn4.skygo.mn/live/disk1/Malchin/DASH-FTA/Malchin.mpd
@@ -466,7 +465,7 @@ CCTV-15 (720p),http://74.91.26.218:82/live/cctv15hd.m3u8
 CCTV-Storm Music (1080p),http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
 Euro Indie Music Chart TV (360p),http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
 Gugak TV (1080p),https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
-Trace Christmas,https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8
+Trace Christmas (1080p),https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS_hd/index.m3u8
 TV Bozsike Hamburg HD (1080p),https://rtmp.radiobozsike.com/hls/stream1.m3u8
 Vijay Takkar APAC (1080p),https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd
 Lifestyle,#genre#
