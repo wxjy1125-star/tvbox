@@ -174,6 +174,7 @@ FTV (Taiwan) (720p) [Not 24/7],http://seb.sason.top/ptv/ftv.php?id=ms
 FTV One (720p) [Not 24/7],http://seb.sason.top/ptv/ftv.php?id=dy
 Fuji TV [Not 24/7],https://fujitv4.mov3.co/hls/fujitv.m3u8
 Fujian Comprehensive Channel,http://120.39.52.202:5140/福建综合
+Fujian Straits TV,http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 Guangzhou TV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 Guizhou TV (2160p),https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 Hebei TV (540p),https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
@@ -272,7 +273,6 @@ CHC Home Theater (1080p),http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/888
 Documentary Humanities Channel (1080p),http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8
 Dunhuang TV (1080p),http://117.156.28.119/270000001111/1110000028/index.m3u8
 EBC Variety,http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro
-Fujian Straits TV,http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 Global TV (Mongolia) (1080p),https://cdn4.skygo.mn/live/disk1/GlobalTV/DASH-FTA/GlobalTV.mpd
 Golden Jade (1080p),http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
 GTV (Mongolia) (1080p),https://cdn4.skygo.mn/live/disk1/GTV/DASH-FTA/GTV.mpd
