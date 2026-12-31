@@ -150,6 +150,7 @@ NTD TV Asia-Pacific,https://live.ntdtv.com/aplive200/playlist.m3u8
 NTD TV China,https://live.ntdtv.com/cnlive900/playlist.m3u8
 NTV (Mongolia) (1080p),https://cdn4.skygo.mn/live/disk1/NTVHD/DASH-FTA/NTVHD.mpd
 ONTV (1080p),https://cdn4.skygo.mn/live/disk1/ONTV/DASH-FTA/ONTV.mpd
+Pearl,http://27.41.251.17:1080/hls/568/index.m3u8
 Phoenix Chinese Channel (720p),http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8
 QTV-4,http://119.166.53.110:85/tsfile/live/1004_1.m3u8?authid=0&key=txiptv&playlive=1
 QTV-5,http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
@@ -166,7 +167,7 @@ TDM Ou Mun (720p),http://61.244.22.4/ch1/ch1.live/playlist.m3u8
 TDM-Macau Satellite (720p),https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
 TenGer TV (1080p),https://cdn4.skygo.mn/live/disk1/VTV/DASH-FTA/VTV.mpd
 TM TV (Mongolia) (1080p),https://cdn4.skygo.mn/live/disk1/TM/DASH-FTA/TM.mpd
-TV5 (1080p),https://cdn4.skygo.mn/live/disk1/TV5HD/DASH-FTA/TV5HD.mpd
+TV5 (Mongolia) (1080p),https://cdn4.skygo.mn/live/disk1/TV5HD/DASH-FTA/TV5HD.mpd
 TV5Monde France Belgium Switzerland Monaco (720p),https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8
 TV8 (Mongolia) (1080p),https://cdn4.skygo.mn/live/disk1/TV8HD/DASH-FTA/TV8HD.mpd
 TV9 (Mongolia) (1080p),https://cdn4.skygo.mn/live/disk1/TV9HD/DASH-FTA/TV9HD.mpd
@@ -257,6 +258,7 @@ Jiangsu Variety Channel (576p) [Not 24/7],http://183.207.248.71/gitv/live1/G_JSZ
 MBC Drama (South Korea) (480p) [Geo-blocked],http://mytv.dothome.co.kr/ch/catv/26.php
 MTV (India) International (576p),https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8
 MTV (Japan),http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
+MTV (Taiwan),http://213.145.82.64/s?u=aHR0cHM6Ly90Z2JvdC1zdWIuc2hhcmV3aXRoeW91LmRwZG5zLm9yZy9saXZlL1N0bjc1bVRkTDVkY2pMTjZsRVEwXzVUVDFfbThrdmtmV09OYmxYZ3ppaXhrcVlJVlMzdmRTOV82eGF4TDJxOVVQQ2UtS3p2TXFjMXVYazlxY1VZUWpYUFc5bjZ4S0I3NHZIY0RoYzNKXzZMb3cyN2lVdmgxVmgzR19wcEFlbkVvakdBa3dhbWJKSnM0Z2E2T1VUVDZMN1BIQ1pnU1lReVhhbGdPbTdySmVHM1h3M2o4SHItMUwycHpyMnUwcEZtamEzRUxTT0xnTFRFMzR2T1kwT2Y0VE9DQ0dfVG5heWd5VEd0d2dYSkFOM3cwSnpzRkJad2cxM1hRRGFHdGVXbUk0VE9uREIzdlV3LXRta2lGd09wQ3lpU1BqbWN0WXd2NW9zeUp2Q1lpN1FLZUpRLm0zdTg_dT01NTQ5MzQ5OTYw
 NHK World Premium (720p),https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 NHTV (720p),http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8
 Ningxia Satellite Channel (576p),http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8
@@ -270,6 +272,7 @@ Bingtuan Satellite TV (540p) [Not 24/7],http://112.25.48.68/live/program/live/bt
 Bread TV (720p),https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 CCTV-8K HD (1080p),http://192.151.150.154/live/cctv8k.m3u8
 CCTV-Culture of Quality SD (1080p),http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
+Chaozhou Comprehensive Channel,http://27.41.251.17:1080/hls/503/index.m3u8
 CHC Home Theater (1080p),http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8
 Documentary Humanities Channel (1080p),http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8
 Dunhuang TV (1080p),http://117.156.28.119/270000001111/1110000028/index.m3u8
@@ -500,6 +503,9 @@ Relax;Travel,#genre#
 DroneTV (1080p),https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
 Education;Entertainment,#genre#
 Edutainment TV (1080p),https://cdn4.skygo.mn/live/disk1/Education/DASH-FTA/Education.mpd
+Travel,#genre#
+Global Travel Channel,http://120.76.248.139/live/bfgd/4200000147.m3u8
+Yichang Sanxia Travel & Life Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 General;Travel,#genre#
 Guangxi Variety & Travel Channel,http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 Legislative,#genre#
@@ -541,5 +547,3 @@ Series,#genre#
 Videoland Drama,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama
 Documentary;Education;Outdoor;Relax,#genre#
 WildEarth (1080p),https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
-Travel,#genre#
-Yichang Sanxia Travel & Life Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
