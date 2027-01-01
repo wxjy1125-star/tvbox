@@ -77,6 +77,7 @@ Armenia 1 Sattelite (1080p),https://amtv.tulixcdn.com/amtv2/am2abr/index.m3u8
 Baicheng TV [Geo-blocked],https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 Beijing Satellite TV [Not 24/7],http://ivi.bupt.edu.cn/hls/btv1.m3u8
 Beijing Satellite TV HD (2160p),http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR
+BS Fuji (1080p),http://136.239.158.18:6610/001/2/ch00000090990000001165/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqH%2B5l99GK8Rg%2FAZvU0C4flytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001376&contentid=ch00000000000000001376&videoid=ch00000090990000001165&recommendtype=0&userid=1293542013193&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FHCWZ7XXFIVXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 C1 (1080p),https://cdn4.skygo.mn/live/disk1/C1/DASH-FTA/C1.mpd
 Canal Macau (720p) [Not 24/7],https://live3.tdm.com.mo/ch2/ch2.live/playlist.m3u8
 CCTV-1 (720p),http://74.91.26.218:82/live/cctv1hd.m3u8
@@ -145,6 +146,7 @@ MNB (1080p),https://cdn4.skygo.mn/live/disk1/MNB/DASH-FTA/MNB.mpd
 MNB World (1080p),https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd
 Nanchang News & Generalist Channel,https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8
 NBT World (1080p),https://cdn-edge.iiptvcdn.com/live_event/smil:d36f-93c1-9c58-fdcc-427f.smil/playlist.m3u8
+NHK BS (1080p),http://136.158.97.2:6610/001/2/ch00000090990000001214/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqvraU%2BA8%2FN%2B6NCam0oBPn1ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001445&contentid=ch00000000000000001445&videoid=ch00000090990000001214&recommendtype=0&userid=1516257620825&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=N8EJG3JY51DXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 NHK General TV JOJG-DTV (1080i),https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
 NTD TV Asia-Pacific,https://live.ntdtv.com/aplive200/playlist.m3u8
 NTD TV China,https://live.ntdtv.com/cnlive900/playlist.m3u8
@@ -202,7 +204,6 @@ Chifeng Comprehensive News Chanel,http://play1-qk.nmtv.cn/live/1735546697341033.
 Chuxiong News Channel [Not 24/7],http://hwapi.yntv.net/ew265l/848y54.m3u8
 Chuzhou News Channel (1080p),http://live.cztv.cc:85/live/xwpd.m3u8
 CNA International (576p),https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
-CNNj (1080p),http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
 CTS News [Geo-blocked],http://seb.sason.top/sc/hsxw_fhd.m3u8
 Dongguan Comprehensive News Channel,http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
 DW English (1080p),https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
@@ -213,7 +214,7 @@ Elyssa TV (1080p),https://tv.elyssatv.com/live/master.m3u8
 ETV (Mongolia) (1080p),https://cdn4.skygo.mn/live/disk1/ETV/DASH-FTA/ETV.mpd
 Euronews English (720p),https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
 Euronews English HD,https://dash4.antik.sk/live/test_euronews/playlist.m3u8
-France 24 (1080p),https://freem3u.xyz/api/live/play.m3u8?vid=10007
+France 24 (1080p),https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
 France 24 English (1080p),https://france24.lls.pbs.org/index.m3u8
 Gugbang TV (1080p) [Not 24/7],http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
 Harbin Comprehensive News Channel,http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
@@ -255,9 +256,9 @@ DreamTV (1080p),https://cdn4.skygo.mn/live/disk1/Dreambox/DASH-FTA/Dreambox.mpd
 Hunan Entertainment Channel,http://192.151.150.154/live/hnyl.m3u8
 Jade (1080p),http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
 Jiangsu Variety Channel (576p) [Not 24/7],http://183.207.248.71/gitv/live1/G_JSZY/G_JSZY
+Mansudae Television [Not 24/7],https://live.koryocdn.org/mansudae/89132171/video.m3u8
 MBC Drama (South Korea) (480p) [Geo-blocked],http://mytv.dothome.co.kr/ch/catv/26.php
 MTV (India) International (576p),https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8
-MTV (Japan),http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
 MTV (Taiwan),http://213.145.82.64/s?u=aHR0cHM6Ly90Z2JvdC1zdWIuc2hhcmV3aXRoeW91LmRwZG5zLm9yZy9saXZlL1N0bjc1bVRkTDVkY2pMTjZsRVEwXzVUVDFfbThrdmtmV09OYmxYZ3ppaXhrcVlJVlMzdmRTOV82eGF4TDJxOVVQQ2UtS3p2TXFjMXVYazlxY1VZUWpYUFc5bjZ4S0I3NHZIY0RoYzNKXzZMb3cyN2lVdmgxVmgzR19wcEFlbkVvakdBa3dhbWJKSnM0Z2E2T1VUVDZMN1BIQ1pnU1lReVhhbGdPbTdySmVHM1h3M2o4SHItMUwycHpyMnUwcEZtamEzRUxTT0xnTFRFMzR2T1kwT2Y0VE9DQ0dfVG5heWd5VEd0d2dYSkFOM3cwSnpzRkJad2cxM1hRRGFHdGVXbUk0VE9uREIzdlV3LXRta2lGd09wQ3lpU1BqbWN0WXd2NW9zeUp2Q1lpN1FLZUpRLm0zdTg_dT01NTQ5MzQ5OTYw
 NHK World Premium (720p),https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 NHTV (720p),http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8
@@ -373,7 +374,6 @@ Bloomberg TV Asia Live Event (720p),https://bloomberg.com/media-manifest/streams
 Bloomberg TV Mongolia (1080p),https://cdn4.skygo.mn/live/disk1/BloombergMon/DASH-FTA/BloombergMon.mpd
 CCTV-2 (720p),http://74.91.26.218:82/live/cctv2hd.m3u8
 CGTN Global Biz (1080p),https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
-CNBC Asia HD (1080p),https://freem3u.xyz/api/live/play.m3u8?vid=9855
 Hong Kong International Business Channel (1080p) [Geo-blocked],https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
 HOY 76,http://70.39.201.210/gatt?id=gat%3A%3Ahoy76
 Jiangxi Economy & Life Channel,https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv3.m3u8
@@ -525,7 +525,7 @@ Motorvision,https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8
 wedotv Cars (720p),https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8
 Culture;News,#genre#
 NHK World-Japan (1080p),https://cdn.pishow.tv/ott/live/455/master.m3u8
-NHK World-Japan HD (1080p),https://freem3u.xyz/api/live/play.m3u8?vid=106
+NHK World-Japan HD (720p),http://170.83.16.50/NHK_WORLD/index.m3u8
 Lifestyle;News,#genre#
 NowMedia Television (1080p),https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a4243540d4b911f0b624bda5e9a32aa9/index.m3u8
 NowMedia Television Spanish (1080p),https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8
